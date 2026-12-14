@@ -128,6 +128,18 @@
       entry.dl.setAttribute('download', base + '.' + res.ext);
     }
     entry.card.setAttribute('data-logo-ext', res.ext);
+    var hq = res.ext === 'png';
+    entry.card.classList.toggle('card-hq', hq);
+    var badge = entry.card.querySelector('.hq-badge');
+    if (hq && !badge) {
+      badge = document.createElement('span');
+      badge.className = 'hq-badge';
+      badge.textContent = '★ کیفیت بالا';
+      badge.title = 'لوگو با کیفیت بالاتر (PNG)';
+      entry.card.insertBefore(badge, entry.card.firstChild);
+    } else if (!hq && badge) {
+      badge.parentNode.removeChild(badge);
+    }
   }
 
   function resolveLogo(entry) {
