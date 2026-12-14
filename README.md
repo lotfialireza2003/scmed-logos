@@ -161,11 +161,101 @@
 
 مجموع اعضای کلان‌منطقه ۱۰: **۱۱٬۰۵۲**
 
+## راهنمای تعویض لوگو
+
+برای عوض کردن لوگوی هر کمیته لازم نیست کدی بنویسید؛ فقط کافی است فایل جدید را در گیت‌هاب آپلود کنید:
+
+1. در [مخزن scmed-logos](https://github.com/lotfialireza2003/scmed-logos) وارد پوشه `logos` و سپس پوشه کلان‌منطقه همان دانشگاه شوید (مثلاً `logos/region-02/` برای تبریز).
+2. نام فایل جدید را **دقیقاً** برابر آیدی کانال تلگرام آن کمیته بگذارید (به حروف بزرگ و کوچک دقت کنید) و پسوند آن `.png` یا `.jpg` باشد. مثلاً برای تبریز: `SCMED_TBZMED.png`.
+3. روی **Add file** و سپس **Upload files** بزنید، فایل را داخل صفحه بکشید و **Commit changes** را بزنید.
+4. ۱ تا ۲ دقیقه صبر کنید تا صفحه به‌روز شود، بعد صفحه را با **Ctrl+Shift+R** (در مک: Cmd+Shift+R) رفرش کنید.
+
+نکته‌ها:
+
+- **PNG بر JPG اولویت دارد.** اگر فایلی با پسوند `.png` و همان نام آپلود کنید، صفحه آن را به‌جای `.jpg` قبلی نشان می‌دهد و لازم نیست فایل `.jpg` قدیمی را پاک کنید. (فایل‌های `.jpeg` و `.webp` هم در صورت نبودن png و jpg پذیرفته می‌شوند.)
+- برای برگشتن به لوگوی قبلی، کافی است فایل `.png` اضافه‌شده را حذف کنید.
+- تصویر **مربعی** بهترین نتیجه را می‌دهد؛ اندازه پیشنهادی حدود **۵۱۲×۵۱۲** پیکسل یا بزرگ‌تر است.
+- دکمه «دانلود لوگو» همان فایلی را دانلود می‌کند که روی صفحه نمایش داده می‌شود (با همان پسوند).
+- دکمه «دانلود همه لوگوها (ZIP)» فایل ZIP را همان لحظه در مرورگر و از روی لوگوهای فعلی می‌سازد، پس همیشه لوگوهای جدید را دارد. فایل `downloads/SCMED-logos-by-region.zip` و `downloads/index.csv` داخل مخزن و برگه‌های contact-sheet داخل ZIP نسخه اولیه هستند و با تعویض لوگو خودکار به‌روز نمی‌شوند.
+
+| دانشگاه | پوشه | نام فایل (بدون پسوند) | نمونه نام فایل |
+|---|---|---|---|
+| دانشگاه علوم پزشکی بابل | `logos/region-01/` | `SCMED_BMU` | `SCMED_BMU.png` یا `SCMED_BMU.jpg` |
+| دانشگاه علوم پزشکی شاهرود | `logos/region-01/` | `SCMED_SHMU` | `SCMED_SHMU.png` یا `SCMED_SHMU.jpg` |
+| دانشگاه علوم پزشکی سمنان | `logos/region-01/` | `SCMED_Semums` | `SCMED_Semums.png` یا `SCMED_Semums.jpg` |
+| دانشگاه علوم پزشکی مازندران | `logos/region-01/` | `SCMEDMazUMS` | `SCMEDMazUMS.png` یا `SCMEDMazUMS.jpg` |
+| دانشگاه علوم پزشکی گلستان | `logos/region-01/` | `SCMED_Golestan` | `SCMED_Golestan.png` یا `SCMED_Golestan.jpg` |
+| دانشگاه علوم پزشکی گیلان | `logos/region-01/` | `SCMED_GUILAN` | `SCMED_GUILAN.png` یا `SCMED_GUILAN.jpg` |
+| دانشگاه علوم پزشکی تبریز | `logos/region-02/` | `SCMED_TBZMED` | `SCMED_TBZMED.png` یا `SCMED_TBZMED.jpg` |
+| دانشگاه علوم پزشکی ارومیه | `logos/region-02/` | `SCMED_UMSU` | `SCMED_UMSU.png` یا `SCMED_UMSU.jpg` |
+| دانشگاه علوم پزشکی اردبیل | `logos/region-02/` | `arumsscmedch` | `arumsscmedch.png` یا `arumsscmedch.jpg` |
+| دانشکده علوم پزشکی مراغه | `logos/region-02/` | `SCMED_maragheh` | `SCMED_maragheh.png` یا `SCMED_maragheh.jpg` |
+| دانشکده علوم پزشکی خلخال | `logos/region-02/` | `khalums_SCMED` | `khalums_SCMED.png` یا `khalums_SCMED.jpg` |
+| دانشکده علوم پزشکی سراب | `logos/region-02/` | `SCMED_sarab` | `SCMED_sarab.png` یا `SCMED_sarab.jpg` |
+| دانشکده علوم پزشکی خوی | `logos/region-02/` | `scmed_khoy` | `scmed_khoy.png` یا `scmed_khoy.jpg` |
+| دانشگاه علوم پزشکی ایلام | `logos/region-03/` | `IlamSCMED` | `IlamSCMED.png` یا `IlamSCMED.jpg` |
+| دانشگاه علوم پزشکی کردستان | `logos/region-03/` | `mukscmed` | `mukscmed.png` یا `mukscmed.jpg` |
+| دانشگاه علوم پزشکی کرمانشاه | `logos/region-03/` | `KUMS_SCMED` | `KUMS_SCMED.png` یا `KUMS_SCMED.jpg` |
+| دانشکده علوم پزشکی اسدآباد | `logos/region-03/` | `SCMED_asaums` | `SCMED_asaums.png` یا `SCMED_asaums.jpg` |
+| دانشگاه علوم پزشکی همدان | `logos/region-03/` | `SCMED_UMSHA` | `SCMED_UMSHA.png` یا `SCMED_UMSHA.jpg` |
+| دانشگاه علوم پزشکی جندی شاپور اهواز | `logos/region-04/` | `Scmed_ajums` | `Scmed_ajums.png` یا `Scmed_ajums.jpg` |
+| دانشگاه علوم پزشکی لرستان | `logos/region-04/` | `SCMED_LUMS` | `SCMED_LUMS.png` یا `SCMED_LUMS.jpg` |
+| دانشگاه علوم پزشکی آبادان | `logos/region-04/` | `Aums_SCMED` | `Aums_SCMED.png` یا `Aums_SCMED.jpg` |
+| دانشگاه علوم پزشکی دزفول | `logos/region-04/` | `scmed_dums` | `scmed_dums.png` یا `scmed_dums.jpg` |
+| دانشکده علوم پزشکی شوشتر | `logos/region-04/` | `SCMED_SHUMS` | `SCMED_SHUMS.png` یا `SCMED_SHUMS.jpg` |
+| دانشکده علوم پزشکی بهبهان | `logos/region-04/` | `SCMED_BEHUMS` | `SCMED_BEHUMS.png` یا `SCMED_BEHUMS.jpg` |
+| دانشگاه علوم پزشکی شیراز | `logos/region-05/` | `Scmed_Sums` | `Scmed_Sums.png` یا `Scmed_Sums.jpg` |
+| دانشگاه علوم پزشکی فسا | `logos/region-05/` | `SCMED_FUMS` | `SCMED_FUMS.png` یا `SCMED_FUMS.jpg` |
+| دانشگاه علوم پزشکی هرمزگان | `logos/region-05/` | `SCMED_HUMS` | `SCMED_HUMS.png` یا `SCMED_HUMS.jpg` |
+| دانشکده علوم پزشکی گراش | `logos/region-05/` | `Gerums_SCMED` | `Gerums_SCMED.png` یا `Gerums_SCMED.jpg` |
+| دانشگاه علوم پزشکی جهرم | `logos/region-05/` | `jumsscmed` | `jumsscmed.png` یا `jumsscmed.jpg` |
+| دانشگاه علوم پزشکی یاسوج | `logos/region-05/` | `Scmed_yums` | `Scmed_yums.png` یا `Scmed_yums.jpg` |
+| دانشکده علوم پزشکی لارستان | `logos/region-05/` | `SCMED_Larestan` | `SCMED_Larestan.png` یا `SCMED_Larestan.jpg` |
+| دانشگاه علوم پزشکی بوشهر | `logos/region-05/` | `scmed_bpums` | `scmed_bpums.png` یا `scmed_bpums.jpg` |
+| دانشگاه علوم پزشکی زنجان | `logos/region-06/` | `SCMED_ZUMS` | `SCMED_ZUMS.png` یا `SCMED_ZUMS.jpg` |
+| دانشگاه علوم پزشکی اراک | `logos/region-06/` | `SCMED_AUMS` | `SCMED_AUMS.png` یا `SCMED_AUMS.jpg` |
+| دانشگاه علوم پزشکی قزوین | `logos/region-06/` | `studentsCommitteeofMEd_qums` | `studentsCommitteeofMEd_qums.png` یا `studentsCommitteeofMEd_qums.jpg` |
+| دانشگاه علوم پزشکی البرز | `logos/region-06/` | `SCMED_ABZUMS` | `SCMED_ABZUMS.png` یا `SCMED_ABZUMS.jpg` |
+| دانشگاه علوم پزشکی قم | `logos/region-06/` | `MUQ_SCMED` | `MUQ_SCMED.png` یا `MUQ_SCMED.jpg` |
+| دانشگاه علوم پزشکی ساوه | `logos/region-06/` | `SCMEDsavehums` | `SCMEDsavehums.png` یا `SCMEDsavehums.jpg` |
+| دانشکده علوم پزشکی خمین | `logos/region-06/` | `scmed_khumss` | `scmed_khumss.png` یا `scmed_khumss.jpg` |
+| دانشگاه علوم پزشکی شهرکرد | `logos/region-07/` | `sc_med` | `sc_med.png` یا `sc_med.jpg` |
+| دانشگاه علوم پزشکی اصفهان | `logos/region-07/` | `scmed_mui` | `scmed_mui.png` یا `scmed_mui.jpg` |
+| دانشگاه علوم پزشکی شهید صدوقی یزد | `logos/region-07/` | `SCMED_Yazd` | `SCMED_Yazd.png` یا `SCMED_Yazd.jpg` |
+| دانشگاه علوم پزشکی کاشان | `logos/region-07/` | `SCMED_KAUMS` | `SCMED_KAUMS.png` یا `SCMED_KAUMS.jpg` |
+| دانشگاه علوم پزشکی کرمان | `logos/region-08/` | `SCMED_KMU` | `SCMED_KMU.png` یا `SCMED_KMU.jpg` |
+| دانشگاه علوم پزشکی زاهدان | `logos/region-08/` | `Zahedan_SCMED` | `Zahedan_SCMED.png` یا `Zahedan_SCMED.jpg` |
+| دانشکده علوم پزشکی سیرجان | `logos/region-08/` | `sirumscmed` | `sirumscmed.png` یا `sirumscmed.jpg` |
+| دانشگاه علوم پزشکی بم | `logos/region-08/` | `Bums_Scmed` | `Bums_Scmed.png` یا `Bums_Scmed.jpg` |
+| دانشگاه علوم پزشکی جیرفت | `logos/region-08/` | `Jmu_scmed` | `Jmu_scmed.png` یا `Jmu_scmed.jpg` |
+| دانشگاه علوم پزشکی ایرانشهر | `logos/region-08/` | `SCMED_IRSHUMS` | `SCMED_IRSHUMS.png` یا `SCMED_IRSHUMS.jpg` |
+| دانشگاه علوم پزشکی زابل | `logos/region-08/` | `Scamed_zabol` | `Scamed_zabol.png` یا `Scamed_zabol.jpg` |
+| دانشگاه علوم پزشکی رفسنجان | `logos/region-08/` | `SCMED_RUMS` | `SCMED_RUMS.png` یا `SCMED_RUMS.jpg` |
+| دانشگاه علوم پزشکی مشهد | `logos/region-09/` | `SCMED_MUMS` | `SCMED_MUMS.png` یا `SCMED_MUMS.jpg` |
+| دانشگاه علوم پزشکی خراسان شمالی | `logos/region-09/` | `NKUMSSCMED` | `NKUMSSCMED.png` یا `NKUMSSCMED.jpg` |
+| دانشگاه علوم پزشکی بیرجند | `logos/region-09/` | `scmed_bums` | `scmed_bums.png` یا `scmed_bums.jpg` |
+| دانشگاه علوم پزشکی سبزوار | `logos/region-09/` | `SCMED_MedSab` | `SCMED_MedSab.png` یا `SCMED_MedSab.jpg` |
+| دانشگاه علوم پزشکی نیشابور | `logos/region-09/` | `Studentfed` | `Studentfed.png` یا `Studentfed.jpg` |
+| دانشگاه علوم پزشکی تربت حیدریه | `logos/region-09/` | `SCMED_Thums` | `SCMED_Thums.png` یا `SCMED_Thums.jpg` |
+| دانشگاه علوم پزشکی تربت جام | `logos/region-09/` | `ScmedOfTrjums` | `ScmedOfTrjums.png` یا `ScmedOfTrjums.jpg` |
+| دانشکده علوم پزشکی اسفراین | `logos/region-09/` | `EDC_Esfrums` | `EDC_Esfrums.png` یا `EDC_Esfrums.jpg` |
+| دانشگاه علوم پزشکی گناباد | `logos/region-09/` | `SCMED_GMU` | `SCMED_GMU.png` یا `SCMED_GMU.jpg` |
+| دانشگاه علوم پزشکی وارستگان | `logos/region-09/` | `SCMED_VIMS` | `SCMED_VIMS.png` یا `SCMED_VIMS.jpg` |
+| دانشگاه علوم پزشکی تهران | `logos/region-10/` | `students_EDC_TUMS` | `students_EDC_TUMS.png` یا `students_EDC_TUMS.jpg` |
+| دانشگاه علوم پزشکی شهید بهشتی | `logos/region-10/` | `SCMED_SBMU` | `SCMED_SBMU.png` یا `SCMED_SBMU.jpg` |
+| دانشکده علوم پزشکی ایران | `logos/region-10/` | `SCMED_IUMS` | `SCMED_IUMS.png` یا `SCMED_IUMS.jpg` |
+| دانشگاه علوم پزشکی شاهد | `logos/region-10/` | `SCMED_shahed_university` | `SCMED_shahed_university.png` یا `SCMED_shahed_university.jpg` |
+| دانشگاه علوم پزشکی بقیه الله (عج) | `logos/region-10/` | `SCMED_BMSU` | `SCMED_BMSU.png` یا `SCMED_BMSU.jpg` |
+| دانشگاه علوم پزشکی تربیت مدرس | `logos/region-10/` | — (لینک کانال موجود نیست) | — |
+| دانشگاه علوم پزشکی ارتش (آجا) | `logos/region-10/` | `SEDCAJA` | `SEDCAJA.png` یا `SEDCAJA.jpg` |
+| دانشگاه علوم پزشکی توانبخشی و سلامت اجتماعی | `logos/region-10/` | `scmed_uswr` | `scmed_uswr.png` یا `scmed_uswr.jpg` |
+| دانشگاه آزاد اسلامی | `logos/region-10/` | `SCMED_IAU` | `SCMED_IAU.png` یا `SCMED_IAU.jpg` |
+
 ## ساختار مخزن
 
 ```
 index.html                 صفحه اصلی
-assets/                    استایل، اسکریپت و فونت وزیرمتن (محلی)
+assets/                    استایل، اسکریپت، فونت وزیرمتن (محلی) و کتابخانه JSZip (پوشه vendor)
 data/committees.json       داده‌های همه کمیته‌ها
 logos/region-XX/           لوگوها به تفکیک کلان‌منطقه
 downloads/                 فایل ZIP و CSV

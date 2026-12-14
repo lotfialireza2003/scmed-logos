@@ -158,3 +158,6 @@ footer p { margin: 4px 0; }
 @media (max-width: 360px) {
   .grid { grid-template-columns: 1fr; }
 }
+
+/* ZIP button busy state */
+.btn.is-busy { opacity: .8; cursor: progress; }
