@@ -16,7 +16,6 @@
 ## نکات
 
 - **دانشگاه علوم پزشکی تربیت مدرس** (کلان‌منطقه ۱۰): لینک کانال در فهرست موجود نبود؛ بنابراین لوگو و تعداد اعضا ثبت نشده است.
-- **دانشگاه علوم پزشکی جیرفت** (@Jmu_scmed، کلان‌منطقه ۸): عنوان کانال کلی است («کمیته دانشجویی و توسعه آموزش») و نام جیرفت را ذکر نمی‌کند؛ نیاز به بررسی دارد.
 - لوگوها در پوشه `logos/` با نام لاتین `region-XX/<آیدی کانال>.jpg` ذخیره شده‌اند؛ در فایل ZIP پوشه‌ها به تفکیک کلان‌منطقه با نام فارسی هستند.
 
 ## فهرست کمیته‌ها به تفکیک کلان‌منطقه
@@ -121,7 +120,7 @@
 | ۲ | دانشگاه علوم پزشکی زاهدان | [@Zahedan_SCMED](https://t.me/Zahedan_SCMED) | ۱٬۲۴۱ | [دانلود](logos/region-08/Zahedan_SCMED.jpg) |
 | ۳ | دانشکده علوم پزشکی سیرجان | [@sirumscmed](https://t.me/sirumscmed) | ۲۴۱ | [دانلود](logos/region-08/sirumscmed.jpg) |
 | ۴ | دانشگاه علوم پزشکی بم | [@Bums_Scmed](https://t.me/Bums_Scmed) | ۴۰۷ | [دانلود](logos/region-08/Bums_Scmed.jpg) |
-| ۵ | دانشگاه علوم پزشکی جیرفت ⚠ | [@Jmu_scmed](https://t.me/Jmu_scmed) | ۵۵ | [دانلود](logos/region-08/Jmu_scmed.jpg) |
+| ۵ | دانشگاه علوم پزشکی جیرفت | [@Jmu_scmed](https://t.me/Jmu_scmed) | ۵۵ | [دانلود](logos/region-08/Jmu_scmed.jpg) |
 | ۶ | دانشگاه علوم پزشکی ایرانشهر | [@SCMED_IRSHUMS](https://t.me/SCMED_IRSHUMS) | ۶۳۴ | [دانلود](logos/region-08/SCMED_IRSHUMS.jpg) |
 | ۷ | دانشگاه علوم پزشکی زابل | [@Scamed_zabol](https://t.me/Scamed_zabol) | ۱۳۰ | [دانلود](logos/region-08/Scamed_zabol.jpg) |
 | ۸ | دانشگاه علوم پزشکی رفسنجان | [@SCMED_RUMS](https://t.me/SCMED_RUMS) | ۹۰۷ | [دانلود](logos/region-08/SCMED_RUMS.jpg) |
